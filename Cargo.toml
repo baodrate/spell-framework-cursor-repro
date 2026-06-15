@@ -1,0 +1,15 @@
+[package]
+name = "spell-framework-cursor-repro"
+version = "0.1.0"
+edition = "2024"
+description = "Minimal reproduction of the spell-framework cursor-on-enter bug"
+
+[dependencies]
+slint = { version = "1.15", features = ["renderer-software"] }
+spell-framework = "1.0.5"
+
+[build-dependencies]
+slint-build = "1.15"
+
+[patch.crates-io]
+spell-framework = { git = "https://github.com/VimYoung/Spell", rev = "e70132e" }
